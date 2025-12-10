@@ -22,7 +22,8 @@ buka = 1
 def makanan(stok_miayam,stok_lemontea):
     int_miayam = int(input("Masukkan porsi mi ayam dipesan : "))
     int_lemon_tea = int(input("Masukkan porsi lemon tea dipesan : "))
-    stok_miayam-=int_miayam 
+    stok_miayam-=int_miayam
+    stok_lemontea-=int_lemon_tea 
         
     return stok_miayam,stok_lemontea
 
